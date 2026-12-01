@@ -24,31 +24,30 @@ of the models that were fit and their parameter estimates.
 Consider pinning this App so that further Workflow runs reuse its models
 instead of fitting them again. This way, you can change the settings of
 subsequent Apps (e.g., the isopleth levels of the *Autocorrelated Kernel
-Density Estimate (aKDE)* App) and rerun them without waiting for the models
+Density Estimate (AKDE)* App) and rerun them without waiting for the models
 to be refit.
 
-You can pin an App by opening the App's menu at the top right corner of the App
-and clicking *Pin to this App*.
+You can pin an App by clicking on the pin symbol, or by opening the App's menu 
+at the top right corner of the App container and clicking *Pin to this App*.
 This option is available once the first run of the App has completed.
 
 ### Application scope
 #### Generality of App usability
-This App was developed for any taxonomic group that displays range-resident
-behavior.
+This App was developed for any taxonomic group.
 
 #### Required data properties
-This App is only applicable to data that reflect range-resident behavior. Use
-the *Variogram* App to evaluate whether this property holds for your data.
+This App is applicable to any location data.
 
-For data that are not range-resident, the App may succeed in fitting a model,
+For data that are not range-resident (Use the *Variogram* App to evaluate whether 
+this property holds for your data), the App may succeed in fitting a model,
 but home ranges estimated from such models will have very wide confidence
 intervals and are not meaningful.
 
 ### Input type
-`ctmm::telemetry.list`
+`ctmm::tlmtry.lst` 
 
 ### Output type
-`ctmm model with data`: a list with two elements:
+`ctmm mdl wth dt`: a list with two elements:
 
 1. `model`: a list containing the selected `ctmm` model for each animal.
 2. `data`: the input data passed to the App (an object of type
