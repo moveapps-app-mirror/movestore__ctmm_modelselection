@@ -44,14 +44,14 @@ but home ranges estimated from such models will have very wide confidence
 intervals and are not meaningful.
 
 ### Input type
-`ctmm::tlmtry.lst` 
+`ctmm-telemetry-list`
 
 ### Output type
-`ctmm mdl wth dt`: a list with two elements:
+`ctmm-model`: a list with two elements:
 
 1. `model`: a list containing the selected `ctmm` model for each animal.
 2. `data`: the input data passed to the App (an object of type
-   `telemetry.list`).
+   `ctmm-telemetry-list`).
 
 ### Artefacts
 `model_comparison.csv` contains the comparison results for each candidate model
